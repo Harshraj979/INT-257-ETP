@@ -1,3 +1,7 @@
+// Create a /products page that simulates a slow data load using a 2-second delay. 
+// Implement a loading.js file to show a loading message while the page loads, and an error.js file that displays an error message 
+// with a "Try Again" button when the data fetch fails. Add a button or condition to trigger the error deliberately.
+
 import Link from "next/link";
 
 async function getProducts(shouldFail) {
